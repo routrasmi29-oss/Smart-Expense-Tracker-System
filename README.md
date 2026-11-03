@@ -1,26 +1,24 @@
 # 💰 Smart Expense Tracker System
 
-### A Smart Web-Based Application for Managing Personal Finance
+### A Web-Based Personal Finance Management Application
 
 ## 📌 Project Overview
 
-Smart Expense Tracker System is a web-based application developed to help users manage their personal finances efficiently.
+Smart Expense Tracker System is a web-based application designed to help users manage their personal finances efficiently. It allows users to track their income, expenses, budgets, and savings in one place.
 
-It allows users to track their income, daily expenses, monthly budgets, savings, and available balance in one place.
-
-The main purpose of this project is to help users understand their spending habits, control unnecessary expenses, and improve their financial planning.
+The main purpose of this project is to help users monitor their daily spending, manage monthly budgets, and maintain better financial planning.
 
 ## 🚀 Technologies Used
 
 | Technology | Purpose |
 |---|---|
 | HTML5 | Structure of the website |
-| CSS3 | Website styling and responsive design |
+| CSS3 | Styling and responsive design |
 | JavaScript | Interactive functionality |
 | PHP | Backend development |
 | MySQL | Database management |
 | phpMyAdmin | Database administration |
-| Visual Studio Code | Development environment |
+| Notepad++ | Code Editor |
 
 ## ✨ Key Features
 
@@ -29,85 +27,67 @@ The main purpose of this project is to help users understand their spending habi
 - Secure Login and Logout
 - User Account Management
 
-### 📊 2. Dashboard
+### 💵 2. Income Management
+- Add Income
+- Manage Monthly Income
+- View Income History
+
+### 💳 3. Expense Management
+- Add Daily Expenses
+- Manage Expense Categories
+- View Expense History
+- Track Daily, Monthly and Yearly Expenses
+
+### 📊 4. Dashboard
 - Total Income Overview
 - Total Expenses Overview
 - Available Balance
-- Savings Summary
-- Financial Overview
+- Financial Summary
+- Expense Charts and Reports
 
-### 💵 3. Income Management
-- Add Monthly Income
-- Manage Income Records
-- View Income History
-
-### 💳 4. Expense Management
-- Add Daily Expenses
-- Manage Expense Categories
-- Track Spending
-- View Expense History
-
-### 📁 5. Category Management
+### 📁 5. Budget Management
 - Create Expense Categories
 - Allocate Budget to Categories
-- Monitor Category-Wise Spending
-
-### 🎯 6. Budget Management
-- Set Monthly Budgets
-- Allocate Budget by Category
-- Monitor Budget Usage
+- Monitor Category-wise Spending
 - Track Remaining Budget
 
-### 💰 7. Savings Management
-- Add Savings Goals
-- Manage Savings Records
+### 💰 6. Savings Management
+- Set Savings Goals
+- Manage Monthly Savings
 - Track Savings Progress
 
-### 📈 8. Reports and Analytics
+### 📈 7. Reports and Analysis
 - Daily Expense Reports
 - Monthly Expense Reports
 - Yearly Expense Reports
-- Expense Charts and Graphs
-- Financial Analysis
+- Visual Financial Analysis
 
-### 📄 9. Additional Features
-- Download Expense Reports in PDF
+### 🌟 8. Additional Features
+- PDF Report Download
 - Voice Notifications
 - Multi-language Support (English, Hindi, Odia)
 - Emergency Fund Management
-- Carry Forward Previous Month Balance
+- Previous Month Balance Carry Forward
 
-## 📂 Project Structure
+## 📂 Project Modules
 
-```text
-Smart-Expense-Tracker/
-│
-├── config/
-├── css/
-├── js/
-├── images/
-├── includes/
-│
-├── index.php
-├── login.php
-├── register.php
-├── dashboard.php
-├── income.php
-├── expense.php
-├── category.php
-├── budget.php
-├── savings.php
-├── history.php
-├── reports.php
-│
-└── README.md
-```
+1. User Registration and Login
+2. Dashboard
+3. Income Management
+4. Expense Management
+5. Category Management
+6. Budget Allocation
+7. Savings Management
+8. Transaction History
+9. Reports and Charts
 
-*Note: The folder structure above is an illustrative example. Adjust it according to your actual project files.*
+## 🗄️ Database Management
 
-## 🗄️ Database Structure
+**Database:** MySQL
 
-The application uses MySQL database with the following main tables:
+**Database Tool:** phpMyAdmin
+
+Main Database Tables:
 
 - USER
 - INCOME
@@ -118,68 +98,51 @@ The application uses MySQL database with the following main tables:
 
 ## ⚙️ Installation and Setup
 
-### Step 1: Install Required Software
+### Step 1: Download the Project
 
-- XAMPP
-- Visual Studio Code
-- Web Browser
+Download or clone the project repository.
 
-### Step 2: Clone Repository
+### Step 2: Setup Local Server
 
-```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
-```
+Install a local PHP and MySQL server environment such as XAMPP.
 
-### Step 3: Move Project Folder
+### Step 3: Copy Project Files
 
 Place the project folder inside the XAMPP `htdocs` directory.
 
-### Step 4: Start XAMPP
+### Step 4: Create Database
 
-Start the following services:
-
-- Apache
-- MySQL
+1. Start Apache and MySQL.
+2. Open phpMyAdmin.
+3. Create a new MySQL database.
+4. Import the project's SQL database file.
 
 ### Step 5: Configure Database
 
-1. Open phpMyAdmin.
-2. Create a database named `smart_expense_tracker`.
-3. Import the project's SQL database file.
-4. Configure database connection settings in the project.
+Update the database connection settings in the PHP configuration file according to your local MySQL credentials.
 
-### Step 6: Run the Application
+### Step 6: Run the Project
 
 Open your browser and visit:
 
-```text
-http://localhost/Smart-Expense-Tracker/
-```
+http://localhost/SmartExpenseTracker/
 
-## 🎯 Project Objectives
+## 🎯 Project Objective
 
-- To manage personal income and expenses.
-- To improve financial planning.
-- To monitor monthly budgets.
-- To encourage regular savings.
-- To generate financial reports.
-- To provide an easy-to-use personal finance management system.
-
-## 🔮 Future Enhancements
-
-- AI-Based Expense Prediction
-- Advanced Financial Analytics
-- Mobile Application Integration
-- Automatic Expense Categorization
+The objective of this project is to develop a user-friendly financial management application that helps individuals track their income, control expenses, manage budgets, and improve their savings habits.
 
 ## 👨‍💻 Developer
 
 **Rasmiranjan Rout**
 
-B.Sc. Information Technology Management Graduate
+Project Name: Smart Expense Tracker System
 
-**Interests:** Python, Web Development, Software Engineering
+Technology: HTML, CSS, JavaScript, PHP and MySQL
+
+Code Editor: Notepad++
+
+Database Tool: phpMyAdmin
 
 ---
 
-⭐ If you find this project useful, feel free to explore and support the repository.
+⭐ If you find this project useful, don't forget to explore the repository!
